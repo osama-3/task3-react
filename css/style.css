@@ -1,0 +1,389 @@
+
+body{
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    overflow-x: hidden;
+    margin: 0;
+}
+/*
+===========================
+Start NavBar 
+===========================
+*/
+
+nav{
+    padding: 8px;
+    background-color: #fff;
+    position: fixed !important;
+    left: 0;
+    top: 0;
+    right: 0;
+    box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 8%) !important;
+    z-index: 999999999;
+
+}
+nav ul li{
+    font-size: 20px;
+    font-family: cursive;
+}
+.navbar-brand{
+    color: #183153;
+    font-size: 26px;
+    font-family: cursive;
+    letter-spacing: 2px;
+}
+.feedback-trigger{
+    background-color: #183153;
+    border: none;
+    outline: none;
+    letter-spacing: 1px;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+.feedback-trigger span{
+    margin-left: 8px;
+}
+
+/*
+===========================
+End NavBar 
+===========================
+*/
+
+/*
+===========================
+Start Header  
+===========================
+*/
+
+header {
+    margin: 0;
+    min-height: 560px;
+    padding: 120px 0 60px;
+}
+header img{
+    width: 220px;
+}
+header .store-badge{
+    width: 160px;
+    margin: 0 8px 12px 0;
+}
+header .boxes h2{
+    font-size: 46px;
+    color: #172ab5;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+header .boxes p {
+    font-size: 19px;
+    color: #777;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+header .img-header{
+    width: 450px;
+}
+
+@media only screen and (max-width:991px){
+    nav ul li{
+        text-align: center;
+        margin-top: 8px;
+    }
+    .feedback-trigger{
+        margin-left: 0;
+    }
+}
+
+@media only screen and (max-width:768px){
+    header{
+        padding-top: 110px;
+        text-align: center;
+    }
+    header .boxes h2{
+        font-size: 36px;
+    }
+    header img{
+        width: 162px;
+        margin: 0 auto;
+        display: inherit;
+        margin-bottom: 10px;
+    }
+    header .store-badge{
+        display: inline-block;
+        width: 145px;
+        margin: 0 4px 12px;
+    }
+    header .img-header{
+        width: 400px;
+    }
+}
+
+
+/*
+===========================
+End Header
+===========================
+*/
+
+
+/*
+===========================
+Start About Section 
+===========================
+*/
+
+.about{
+    margin-top: 0;
+    text-align: center;
+    width: 100%;
+    background: linear-gradient(45deg, #2937f0, #9f1ae2) !important;
+    min-height: 400px;
+    padding: 60px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: cursive;
+}
+.about h4{
+    font-size: 38px;
+    line-height: 1.5;
+}
+.about img{
+    width: 165px;
+    margin-top: 40px;
+}
+
+
+@media only screen and (max-width:768px) {
+    .about{
+        min-height: 420px;
+        padding: 60px 16px;
+    }
+    .about h4{
+        font-size: 28px;
+    }
+    
+}
+/*
+===========================
+End About Section 
+===========================
+*/
+
+/*
+===========================
+Start Device Section 
+===========================
+*/
+
+.device{
+    padding: 80px 0;
+}
+.features-page,
+.download-page{
+    padding-top: 70px;
+}
+.device-image{
+    max-height: 550px;
+}
+.feature{
+    padding: 24px 18px;
+}
+.device .hart-icon {
+    font-size: 40px;
+    display: block;
+    margin: 0 auto;
+    color: #153a5ae8;
+    
+
+}
+.device h2{
+    font-family: inherit;
+    margin-top: 10px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+.device .feature p{
+    color: #777;
+    font-size: 17px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+
+
+/*
+===========================
+End Device Section 
+===========================
+*/
+
+/* 
+=======================
+Start Age Section
+=======================
+*/
+.age{
+    margin: 0;
+    padding: 80px 0;
+}
+.age h2{
+    font-size: 50px;
+    font-family: inherit;
+}
+.age p {
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.5;
+    color: #777;
+    letter-spacing: 1px;
+}
+.age img{
+    border-radius: 50%;
+    width: 400px;
+    max-width: 100%;
+}
+
+
+/* 
+=======================
+End Age Section
+=======================
+*/
+
+
+/* 
+=======================
+Start DownLoad Section
+=======================
+*/
+
+.download{
+    background-image: url('../img/photo-1620207418302-439b387441b0.jpg');
+    min-height: 500px;
+    align-items: center;
+    display: flex;
+    color: #fff;
+    filter: brightness(0.999);
+    transition: all 1s ease-in-out;
+    background-position: center;
+    background-size: cover;
+    padding: 70px 0;
+}
+.download:hover{
+filter: brightness(.8);
+cursor: pointer;
+}
+.download h3{
+    font-size: 50px;
+    z-index: 4;
+}
+.download button{
+    color:#fff !important;
+}
+
+
+
+
+/* 
+=======================
+End DownLoad Section
+=======================
+*/
+
+
+/* 
+=======================
+Start App Section
+=======================
+*/
+.app{
+    background: linear-gradient(45deg, #2937f0, #9f1ae2) !important;
+    height: 300px;
+    color: #fff;
+    align-items: center;
+    display: flex;
+    justify-content: center
+}
+.app img{
+    width: 150px;
+    margin: 0 5px;
+}
+
+/* 
+=======================
+End App Section
+=======================
+*/
+
+
+/* 
+=======================
+Start Footer Section
+=======================
+*/
+
+footer{
+    background-color: #000;
+    color: #fff;
+}
+
+.feedback-backdrop{
+    position: fixed;
+    inset: 0;
+    z-index: 1000000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgb(0 0 0 / 55%);
+}
+.feedback-dialog{
+    width: 100%;
+    max-width: 500px;
+    padding: 24px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 12px 40px rgb(0 0 0 / 20%);
+}
+.feedback-header{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+.feedback-header h2{
+    margin: 0;
+    color: #183153;
+    font-size: 24px;
+}
+.feedback-close{
+    border: 0;
+    padding: 0 4px;
+    background: transparent;
+    color: #555;
+    font-size: 28px;
+    line-height: 1;
+}
+.feedback-dialog p{
+    margin: 20px 0;
+    color: #555;
+}
+
+
+/* 
+=======================
+End Footer Section
+=======================
+*/
+
+
+
+
+
+
+
+
